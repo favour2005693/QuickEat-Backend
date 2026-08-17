@@ -1,0 +1,8 @@
+post http://localhost:3000/api/foods
+ Content-Type: application/json
+
+{
+    "name": "beans",
+    "price": "3000",
+    "category": "Beans"
+}
