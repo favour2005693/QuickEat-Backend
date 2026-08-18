@@ -1,8 +1,8 @@
-post http://localhost:3000/api/foods
+post http://localhost:3000/api/signup
  Content-Type: application/json
 
 {
-    "name": "beans",
-    "price": "3000",
-    "category": "Beans"
+    "fullName": "Emmanuel Michael Favour",
+    "email": "favouremma215@gmail.com",
+    "password": "Favour1010"
 }

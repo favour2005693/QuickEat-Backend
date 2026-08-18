@@ -1,5 +1,6 @@
 import express from "express";
-import foodRoutes from "../routes/foodRoutes.js"
+import foodRoutes from "../routes/foodRoutes.js";
+import authRoutes from "../routes/authRoutes.js";
 
 // import food from "./"
 import cors from "cors";
@@ -13,6 +14,7 @@ app.use(cors());
 app.use(express.json());
 
 app.use("/api/foods", foodRoutes);
+app.use("/api/signup", authRoutes);
 
 app.get("/", (req, res) => {
   res.json({message: "Welcome to QuickEat Backend"});
