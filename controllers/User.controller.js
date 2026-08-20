@@ -1,6 +1,6 @@
-import User from "../models/UserModel.js";
 import bcrypt from "bcryptjs";
-
+import User from "../models/UserModel.js";
+import generateToken from "../utils/GenerateToken.js";
 export const CreateUser = async (req, res) => {
   try {
     const { fullName, email, password } = req.body;
@@ -26,9 +26,12 @@ export const CreateUser = async (req, res) => {
       email,
       password: hashPassword,
     });
+
+    const token = generateToken(user._id.toString());
     
     return res.status(201).json({
         message: "Account created successfully.",
+        token,
         user:{
             id: user._id,
             fullName: user.fullName,

@@ -2,7 +2,7 @@ post http://localhost:3000/api/signup
  Content-Type: application/json
 
 {
-    "fullName": "Emmanuel Michael Favour",
-    "email": "favouremma215@gmail.com",
-    "password": "Favour1010"
+    "fullName": "Confidence Godswill ",
+    "email": "test@gmail.com",
+    "password": "Confidenc1010"
 }
